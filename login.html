@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="es.css">
+    <title>Login </title>
+ </head>
+<body>
+    <!-- Encabezado / Navegación -->
+        <header>
+        <img src="IMAGEN/image.png" alt="Logo García Motors" class="w-full h-full object-contain">
+                  </header>
+                      <div class="containerp">
+  
+       <div class="producto-item">
+        <h2>🔑 ACCESO A CLIENTES</h2>
+        <p class="descripcion">Ingresa tus datos para ver tus cotizaciones, citas y pedidos</p>
+
+        <!-- FORMULARIO DE INGRESO -->
+        <form action="cuenta.html" method="POST">
+            
+            <div class="grupo-input">
+                <label for="correo">📧 Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+            </div>
+
+            <div class="grupo-input">
+                <label for="clave">🔒 Contraseña:</label>
+                <input type="password" id="clave" name="clave" placeholder="Escribe tu contraseña" required>
+            </div>
+
+            <!-- BOTÓN DE INGRESAR -->
+            <button type="submit" class="boton-ingresar">✅ INGRESAR</button>
+        </div>
+        </form>
+
+        <!-- ENLACES ADICIONALES -->
+        <div class="enlaces">
+            <a href="registro.html">📌 ¿Eres nuevo? Crear mi cuenta</a>
+            <a href="recuperar.html">📌 ¿Olvidaste tu contraseña?</a>
+        </div>
+
+        <div class="volver">
+            <a href="index.html">← Volver a la página principal</a>
+        </div>
+    </div>
+
+</body>
+</html>

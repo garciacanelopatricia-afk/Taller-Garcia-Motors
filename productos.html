@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="es.css">
+    <title>Taller Mecánico García Motors/Produc</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0A2342',
+                        secondary: '#F59E0B',
+                        darkblue: '#0F3460',
+                        lightblue: '#164888',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(10px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            }
+            .card-shadow {
+                box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+            }
+            .texto-animado {
+                background: linear-gradient(90deg, #0A2342, #164888);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+        }
+    </style>
+<body class="font-sans">
+    <!-- Navegación -->
+    <nav class="bg-primary text-white py-4 px-6 md:px-12 lg:px-20 flex flex-col md:flex-row justify-between items-center">
+        <div class="flex items-center mb-4 md:mb-0 gap-0">
+            <div class="w-20 h-20 flex items-center justify-center overflow-hidden">
+                <img src="IMAGEN/image.png" alt="Logo García Motors" class="w-full h-full object-contain">
+            </div>
+            <div>
+                <h4 class="text-xl font-bold m-1 p-1">García Motors</h4>
+                <p class="text-xs text-gray-300 m-1 p-1">SOLUCIONES AUTOMOTRICES</p>
+            </div>
+        </div>
+        
+        <div class="flex items-center space-x-6">
+            <a href="index.html" class="hover:text-secondary transition-colors">Inicio</a>
+            <a href="nosotros.html" class="hover:text-secondary transition-colors">Nosotros</a>
+            <a href="productos.html" class="text-secondary transition-colors font-medium">Productos</a>
+            <a href="servicios.html" class="hover:text-secondary transition-colors">Servicios</a>
+            <a href="blog.html" class="hover:text-secondary transition-colors">Blog</a>
+            <a href="contactanos.html" class="hover:text-secondary transition-colors">Contacto</a>
+          
+            <div class="buscar-acceso flex items-center gap-4">
+                <span class="cursor-pointer hover:scale-110 transition-transform">🔍 Buscar</span>
+                <a href="login.html" class="bg-secondary hover:bg-secondary/90 px-5 py-2 rounded-md font-medium transition-all transform hover:scale-105 hover:shadow-lg flex items-center gap-2">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="animate-pulse">
+                        <circle cx="12" cy="12" r="11"/>
+                        <circle cx="12" cy="9" r="3"/>
+                        <path d="M6 19a6 6 0 0 1 12 0"/>
+                    </svg>
+                    Acceso a clientes
+                </a>
+                <span class="cursor-pointer hover:scale-110 transition-transform text-xl">🛒</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Productos -->
+    <main class="px-6 md:px-12 lg:px-20 py-10 bg-gradient-to-b from-white to-gray-100 min-h-screen">
+        <h1 class="texto-animado text-[clamp(2rem,5vw,3.5rem)] font-bold text-center mb-6 animate-fade-in">
+            Nuestros Productos
+        </h1>
+        <p class="text-center text-gray-700 max-w-3xl mx-auto mb-8">Trabajamos con piezas de calidad, compatibles con marcas como Chevrolet, Spark, Suzuki, Toyota, Hyundai y más.</p>
+
+        <!-- Filtros -->
+        <div class="filtro-btn-hover">
+            <label >Filtrar por marca:</label>
+
+            <button class="filtro-btn">Hyundai i10</button>
+            <button class="filtro-btn">Suzuki</button>
+            <button class="filtro-btn">Hyundai Elantra</button>
+            <button class="filtro-btn">Chevrolet Spark</button>
+        </div>
+
+        <!-- GRID DE PRODUCTOS: AHORA UNO AL LADO DEL OTRO -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-12">
+            
+            <!-- Producto 1 -->
+            <div class="producto-item bg-white rounded-lg p-5 card-shadow hover:transform hover:scale-[1.02] transition-all">
+                <h3 class="text-xl font-bold text-primary mb-2">Pastilla de Freno</h3>
+                <img src="IMAGEN/funcion-pastillas-freno-como-elegir-cambiar-202287869-1655826772_2.jpg" alt="Pastilla de freno" class="w-full h-32 object-contain mb-3">
+                <p class="text-yellow-500 mb-2">⭐⭐⭐⭐ 4.5 <span class="text-gray-600 text-sm">(16 opiniones)</span></p>
+                <p class="text-gray-700 text-sm mb-3">Pieza esencial para el sistema de frenado, fabricada con materiales de alta resistencia y calidad. Garantiza un frenado seguro, suave y eficaz.</p>
+                <p class="text-sm mb-1"><strong>Versiones:</strong> Estándar | Alta Performance</p>
+                <p class="precio text-2xl font-bold text-green-700 my-2">S/ 75.00</p>
+                <p class="disponible"> Disponible</p>
+                <div>
+                <button class="btn-cantidad">-</button>
+                <span class="texto-cantidad">1</span>
+                <button class="btn-cantidad">+</button>
+                </div>
+                       <div class="flex flex-col gap-2">
+                    <a href="#" class="btn-carrito">🛒Agregar al carrito</a>
+                    <a href="cotización.html" class="btn-cotizacion">Pedir cotización</a>
+                    <a href="#" class="btn-elim">❌ Eliminar</a>
+                </div>
+            </div>
+         
+
+            <!-- Producto 2 -->
+            <div class="producto-item bg-white rounded-lg p-5 card-shadow hover:transform hover:scale-[1.02] transition-all">
+                <h3 class="text-xl font-bold text-primary mb-2">Amortiguador</h3>
+                <img src="IMAGEN/AMORTIGUADOR.jpg" alt="Amortiguador" class="w-full h-32 object-contain mb-3">
+                 <p class="text-yellow-500 mb-2">⭐⭐⭐⭐ 4.5 <span class="text-gray-600 text-sm">(20 opiniones)</span></p>
+                <p class="text-gray-700 text-sm mb-3">Pieza esencial para el sistema de frenado, fabricada con materiales de alta resistencia y calidad. Garantiza un frenado seguro, suave y eficaz.</p>
+                <p class="text-sm mb-1"><strong>Versiones:</strong> Estándar | Alta Performance</p>
+                <p class="precio text-2xl font-bold text-green-700 my-2">S/ 75.00</p>
+                <p class="disponible text-green-600 font-medium text-sm mb-3"> Disponible</p>
+                <div>
+                <button class="btn-cantidad">-</button>
+                <span class="texto-cantidad">1</span>
+                <button class="btn-cantidad">+</button>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <a href="#" class="btn-carrito">🛒Agregar al carrito</a>
+                    <a href="cotización.html" class="btn-cotizacion">Pedir cotización</a>
+                    <a href="#" class="btn-elim">❌ Eliminar</a>
+                </div>
+            </div>
+ <!-- Producto 3 -->
+            <div class="producto-item bg-white rounded-lg p-5 card-shadow hover:transform hover:scale-[1.02] transition-all">
+                <h3 class="text-xl font-bold text-primary mb-2">Resortes</h3>
+                   <img src="IMAGEN/RESORTES.webp"alt="Resortes" class="w-full h-32 object-contain mb-3">
+                <p class="text-yellow-500 mb-2">⭐⭐⭐⭐ 4.5 <span class="text-gray-600 text-sm">(14 opiniones)</span></p>
+                <p class="text-gray-700 text-sm mb-3">Pieza esencial para el sistema de frenado, fabricada con materiales de alta resistencia y calidad. Garantiza un frenado seguro, suave y eficaz.</p>
+                <p class="text-sm mb-1"><strong>Versiones:</strong> Estándar | Alta Performance</p>
+                <p class="precio text-2xl font-bold text-green-700 my-2">S/ 75.00</p>
+                <p class="disponible text-green-600 font-medium text-sm mb-3"> Disponible</p>
+              <div>
+                <button class="btn-cantidad">-</button>
+                <span class="texto-cantidad">1</span>
+                <button class="btn-cantidad">+</button>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <a href="#" class="btn-carrito">🛒Agregar al carrito</a>
+                    <a href="cotización.html" class="btn-cotizacion">Pedir cotización</a>
+                    <a href="#" class="btn-elim">❌ Eliminar</a>
+                </div>
+            </div>
+             <!-- Producto 4 -->
+            <div class="producto-item bg-white rounded-lg p-5 card-shadow hover:transform hover:scale-[1.02] transition-all">
+                <h3 class="text-xl font-bold text-primary mb-2">Palier de Freno</h3>
+                <img src="IMAGEN/PALIER.jpg" alt="Palier" class="w-full h-32 object-contain mb-3">
+                <p class="text-yellow-500 mb-2">⭐⭐⭐⭐ 4.5 <span class="text-gray-600 text-sm">(12 opiniones)</span></p>
+                <p class="text-gray-700 text-sm mb-3">Pieza esencial para el sistema de frenado, fabricada con materiales de alta resistencia y calidad. Garantiza un frenado seguro, suave y eficaz.</p>
+                <p class="text-sm mb-1"><strong>Versiones:</strong> Estándar | Alta Performance</p>
+                <p class="precio text-2xl font-bold text-green-700 my-2">S/ 75.00</p>
+                <p class="disponible text-green-600 font-medium text-sm mb-3"> Disponible</p>
+                   <div>
+                <button class="btn-cantidad">-</button>
+                <span class="texto-cantidad">1</span>
+                <button class="btn-cantidad">+</button>
+                </div>
+                       <div class="flex flex-col gap-2">
+                    <a href="#" class="btn-carrito">🛒Agregar al carrito</a>
+                    <a href="cotización.html" class="btn-cotizacion">Pedir cotización</a>
+                    <a href="#" class="btn-elim">❌ Eliminar</a>
+                </div>
+            </div>
+
+            <!-- Producto 5 -->
+            <div class="producto-item bg-white rounded-lg p-5 card-shadow hover:transform hover:scale-[1.02] transition-all">
+                <h3 class="text-xl font-bold text-primary mb-2">Rotula</h3>
+                <img src="IMAGEN/ROTULA.webp" alt="Rotula"class="w-full h-32 object-contain mb-3">
+                               <p class="text-yellow-500 mb-2">⭐⭐⭐⭐ 4.5 <span class="text-gray-600 text-sm">(14 opiniones)</span></p>
+                <p class="text-gray-700 text-sm mb-3">Pieza esencial para el sistema de frenado, fabricada con materiales de alta resistencia y calidad. Garantiza un frenado seguro, suave y eficaz.</p>
+                <p class="text-sm mb-1"><strong>Versiones:</strong> Estándar | Alta Performance</p>
+                <p class="precio text-2xl font-bold text-green-700 my-2">S/ 75.00</p>
+                <p class="disponible text-green-600 font-medium text-sm mb-3"> Disponible</p>
+               <div>
+                <button class="btn-cantidad">-</button>
+                <span class="texto-cantidad">1</span>
+                <button class="btn-cantidad">+</button>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <a href="#" class="btn-carrito">🛒Agregar al carrito</a>
+                    <a href="cotización.html" class="btn-cotizacion">Pedir cotización</a>
+                    <a href="#" class="btn-elim">❌ Eliminar</a>
+                </div>
+            </div>
+
+            <!-- Producto 6 -->
+            <div class="producto-item bg-white rounded-lg p-5 card-shadow hover:transform hover:scale-[1.02] transition-all">
+                <h3 class="text-xl font-bold text-primary mb-2">Bobilla</h3>
+                <div class="h-32 bg-gray-100 flex items-center justify-center rounded mb-3">
+                    <span class="text-gray-400">Imagen del producto</span>
+                </div>
+                <p class="text-sm text-gray-700 mb-1"><strong>Marca:</strong> Botelli | <strong>Código:</strong> 00080308</p>
+                <p class="text-sm text-gray-700 mb-3"><strong>Compatible con:</strong> Suzuki</p>
+                <p class="precio text-2xl font-bold text-green-700 my-2">S/ 105.00</p>
+                <p class="disponible text-green-600 font-medium text-sm mb-3"> Disponible</p>
+                <div>
+                <button class="btn-cantidad">-</button>
+                <span class="texto-cantidad">1</span>
+                <button class="btn-cantidad">+</button>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <a href="#" class="btn-carrito">🛒Agregar al carrito</a>
+                    <a href="cotización.html" class="btn-cotizacion">Pedir cotización</a>
+                    <a href="#" class="btn-elim">❌ Eliminar</a>
+                </div>
+            </div>
+
+            <!-- Producto 7 -->
+            <div class="producto-item bg-white rounded-lg p-5 card-shadow hover:transform hover:scale-[1.02] transition-all">
+                <h3 class="text-xl font-bold text-primary mb-2">Trapecio</h3>
+               <img src="IMAGEN/TRAPECIO.webp" alt=""class="w-full object-contain mb-3">
+                             <p class="text-sm text-gray-700 mb-1"><strong>Marca:</strong> Botelli | <strong>Código:</strong> 00080308</p>
+                <p class="text-sm text-gray-700 mb-3"><strong>Compatible con:</strong> Suzuki</p>
+                <p class="precio text-2xl font-bold text-green-700 my-2">S/ 105.00</p>
+                <p class="disponible text-green-600 font-medium text-sm mb-3">Disponible</p>
+             <div>
+                <button class="btn-cantidad">-</button>
+                <span class="texto-cantidad">1</span>
+                <button class="btn-cantidad">+</button>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <a href="#" class="btn-carrito">🛒Agregar al carrito</a>
+                    <a href="cotización.html" class="btn-cotizacion">Pedir cotización</a>
+                    <a href="#" class="btn-elim">❌ Eliminar</a>
+                </div>
+            </div>
+
+            <!-- Producto 8 -->
+            <div class="producto-item bg-white rounded-lg p-5 card-shadow hover:transform hover:scale-[1.02] transition-all">
+                <h3 class="text-xl font-bold text-primary mb-2">Bobina de Cremallera</h3>
+                <div class="h-32 bg-gray-100 flex items-center justify-center rounded mb-3">
+                    <span class="text-gray-400">Imagen del producto</span>
+                </div>
+                <p class="text-sm text-gray-700 mb-1"><strong>Marca:</strong> Botelli | <strong>Código:</strong> 00080308</p>
+                <p class="text-sm text-gray-700 mb-3"><strong>Compatible con:</strong> Suzuki</p>
+                <p class="precio text-2xl font-bold text-green-700 my-2">S/ 105.00</p>
+                <p class="disponible text-green-600 font-medium text-sm mb-3"> Disponible</p>
+              <div>
+                <button class="btn-cantidad">-</button>
+                <span class="texto-cantidad">1</span>
+                <button class="btn-cantidad">+</button>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <a href="#" class="btn-carrito">🛒Agregar al carrito</a>
+                    <a href="cotización.html" class="btn-cotizacion">Pedir cotización</a>
+                    <a href="#" class="btn-elim">❌ Eliminar</a>
+                </div>
+            </div>
+
+            <!-- Producto 9 -->
+            <div class="producto-item bg-white rounded-lg p-5 card-shadow hover:transform hover:scale-[1.02] transition-all">
+                <h3 class="text-xl font-bold text-primary mb-2">Manguera de freno</h3>
+                <img src="IMAGEN/MANGUERA-F.webp" alt="">
+                <p class="text-sm text-gray-700 mb-1"><strong>Marca:</strong> Botelli | <strong>Código:</strong> 00080308</p>
+                <p class="text-sm text-gray-700 mb-3"><strong>Compatible con:</strong> Suzuki</p>
+                <p class="precio text-2xl font-bold text-green-700 my-2">S/ 105.00</p>
+                <p class="disponible text-green-600 font-medium text-sm mb-3"> Disponible</p>
+              <div>
+                <button class="btn-cantidad">-</button>
+                <span class="texto-cantidad">1</span>
+                <button class="btn-cantidad">+</button>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <a href="#" class="btn-carrito">🛒Agregar al carrito</a>
+                    <a href="cotización.html" class="btn-cotizacion">Pedir cotización</a>
+                    <a href="#" class="btn-elim">❌ Eliminar</a>
+                </div>
+            </div>
+     </div>
+        <!-- Oferta  Especial -->
+        <div class="oferta bg-secondary/10 border border-secondary rounded-lg p-8 text-center mb-12 card-shadow">
+            <h3 class="text-2xl font-bold text-secondary mb-3">OFERTA ESPECIAL</h3>
+            <p class="text-lg text-gray-800 mb-2">¡Descuentos de hasta el 50% en TODOS los repuestos!</p>
+            <p class="text-gray-700 mb-5">Piezas de freno, suspensión, motor y más.</p>
+            <a href="p-ofertas.html" class="btn inline-block bg-secondary hover:bg-secondary/90 px-6 py-3 rounded-lg text-white font-medium transition-transform hover:scale-105">Ver productos</a>
+        </div>
+
+        <!-- Productos similares -->
+        <div class="mb-12">
+            <h3 class="text-xl font-bold text-primary mb-4">Productos similares</h3>
+            <div class="flex gap-4 flex-wrap">
+                <div class="bg-white p-4 rounded-lg card-shadow w-40 hover:transform hover:scale-105 transition-all">
+                    <p class="font-medium text-gray-800">Pastilla de freno Coreana</p>
+                    <p class="precio text-lg font-bold text-green-700 mt-1">S/ 60.00</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-primary text-white py-10 px-6 md:px-12 lg:px-20">
+        <div class="footer-contenido grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+            <div>
+                <h4 class="text-xl font-bold mb-3">Garcia Motors</h4>
+                <p class="text-gray-300">Tu taller de confianza desde hace más de 15 años, brindando soluciones automotrices de calidad.</p>
+            </div>
+
+            <div class="footer-enlaces">
+                <h4 class="text-lg font-bold mb-3">Enlaces</h4>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="text-gray-300 hover:text-secondary transition-colors">Inicio</a></li>
+                    <li><a href="nosotros.html" class="text-gray-300 hover:text-secondary transition-colors">Nosotros</a></li>
+                    <li><a href="productos.html" class="text-gray-300 hover:text-secondary transition-colors">Productos</a></li>
+                    <li><a href="servicios.html"text-gray-300 hover:text-secondary transition-colors">Servicios</a></li>
+                    <li><a href="contactanos.html" class="text-gray-300 hover:text-secondary transition-colors">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-enlaces">
+                <h4 class="text-lg font-bold mb-3">Ayuda</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">FAQ</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Política de Privacidad</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Términos y Condiciones</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Servicio al Cliente</a></li>
+                    <li><a href="contactanos.html" class="text-gray-300 hover:text-secondary transition-colors">Mapa del Sitio</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Guías</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-3">Suscríbete</h4>
+                <p class="text-gray-300 mb-3">Recibe ofertas y novedades exclusivas</p>
+                <input type="email" placeholder="Tu correo electrónico" class="w-full p-2 rounded bg-white/10 border border-white/20 text-white mb-3 focus:outline-none focus:border-secondary">
+                <button class="w-full bg-secondary hover:bg-secondary/90 py-2 rounded font-medium transition-colors">Suscribirme ahora</button>
+            </div>
+        </div>
+
+        <div class="copyright border-t border-white/20 pt-6 text-center text-gray-400 text-sm">
+            <p>© 2026 | Taller Mecánico Garcia Motors | Todos los derechos reservados. | Políticas de privacidad | Términos y condiciones</p>
+        </div>
+    </footer>   
+</body>
+</html>

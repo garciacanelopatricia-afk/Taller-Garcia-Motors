@@ -1,0 +1,299 @@
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="es.css">
+    <title>Cotización </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        /* Barra superior */
+        .top-bar {
+            background-color: #000;
+            color: #fff;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            background-color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .top-actions {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .action-icon {
+            color: #fff;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .btn-green {
+            background-color: #28a745;
+            color: #fff;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        /* Contenedor principal */
+        .container {
+            max-width: 700px;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 25px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+            font-size: 18px;
+        }
+
+        /* Sección de cotización */
+        .quote-details {
+            margin-bottom: 25px;
+        }
+
+        .quote-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+            font-size: 14px;
+        }
+
+        .total-row {
+            font-weight: bold;
+            font-size: 15px;
+            border-top: 1px solid #ccc;
+            padding-top: 8px;
+            margin-top: 5px;
+        }
+
+        .guarantee {
+            font-size: 13px;
+            color: #666;
+            margin: 8px 0 15px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .btn-danger {
+            background-color: #dc3545;
+            color: #fff;
+        }
+
+        .btn-dark {
+            background-color: #343a40;
+            color: #fff;
+        }
+
+        /* Formulario de datos */
+        .form-section {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 4px;
+        }
+
+        .form-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        label {
+            display: block;
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 4px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 6px 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+
+        textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        .form-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        /* Métodos de pago */
+        .payment-section {
+            margin-bottom: 25px;
+        }
+
+        .payment-title {
+            font-weight: bold;
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+
+        .payment-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            margin-bottom: 6px;
+        }
+
+        .btn-back {
+            background-color: #007bff;
+            color: #fff;
+            float: right;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #343a40;
+            color: #fff;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            align-items: center;
+        }
+
+        .footer-logo {
+            width: 60px;
+            height: 40px;
+            background-color: #fff;
+            color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .footer-subscribe input {
+            width: 180px;
+            padding: 5px;
+        }
+
+        .footer-subscribe button {
+            padding: 5px 10px;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .footer-bottom {
+            margin-top: 15px;
+            font-size: 11px;
+            text-align: center;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <!-- Barra superior -->
+    <div class="top-bar">
+        <div class="logo">Garcia</div>
+        <span>Inicio</span>
+        <div class="top-actions">
+            <a href="#" class="action-icon">🔄</a>
+            <a href="#" class="action-icon">💬</a>
+            <a href="#" class="action-icon">📷</a>
+            <button class="btn-green">P</button>
+            <span>▼</span>
+            <span>▶ Iniciar la presen</span>
+        </div>
+    </div>
+ <!-- Sección Servicios -->
+    <section id="servicios">
+        <h1>Nuestras ofertas</h1>
+        <p>En Garcia Motors nos encargamos de cuidar y reparar tu vehículo con la mejor calidad. Contamos con equipo especializado, herramientas modernas y repuestos certificados.</p>
+
+        <div class="productos-grid">
+            <div class="producto-item">
+                <h2>Rotula</h2>
+            </div>
+            <div class="producto-item">
+            <h2>Sistema de frenos</h2>
+            </div>
+            <div class="producto-item">
+                <h2>Cambio de aceite</h2>
+            </div>
+            <div class="producto-item">
+                <h2>Suspensión y dirección</h2>
+            </div>
+            <div class="servicio-item">
+                <h2>Reparación de motor</h2>
+            </div>
+            <div class="servicio-item">
+                <h2>Venta de repuestos originales y alternativos</h2>
+            </div>
+        </div>
+
+    
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Taller Mecanico García Motors</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="es.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0A2342',
+                        secondary:  '#F59E0B',
+                        darkblue: '#0F3460',
+                        lightblue: '#164888',
+                        plomo: '#6B7280',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-in-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'pulse-slow': 'pulse 3s infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(30px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            }
+            .card-shadow {
+                box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+            }
+            .hover-lift {
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            .hover-lift:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+            }
+            .texto-animado {
+                background: linear-gradient(90deg, #0A2342, #F59E0B, #0A2342);
+                background-size: 200% auto;
+                color: transparent;
+                -webkit-background-clip: text;
+                background-clip: text;
+                animation: brillo 3s linear infinite;
+            }
+            @keyframes brillo {
+                to { background-position: 200% center; }
+            }
+        }
+    </style>
+</head>
+<body class="font-sans overflow-x-hidden">
+    <!-- Navegación -->
+    <nav class="bg-primary text-white py-4 px-6 md:px-12 lg:px-20 flex flex-col md:flex-row justify-between items-center sticky top-0 z-50 shadow-lg transition-all duration-300 hover:bg-darkblue">
+        <div class="flex items-center mb-4 md:mb-0 gap-0">
+            <div class="w-20 h-20 flex items-center justify-center overflow-hidden hover:scale-105 transition-transform duration-300">
+                <img src="IMAGEN/image.png" alt="Logo García Motors" class="w-full h-full object-contain">
+            </div>
+            <div>
+                <h4 class="text-xl font-bold m-1 p-1 animate-pulse-slow">García Motors</h4>
+                <p class="text-xs text-gray-300 m-1 p-1 tracking-wider">SOLUCIONES AUTOMOTRICES</p>
+            </div>
+        </div>
+        
+        <div class="flex items-center space-x-6">
+            <a href="index.html" class="hover:text-secondary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-secondary after:transition-all after:duration-300 hover:after:w-full">Inicio</a>
+            <a href="nosotros.html" class="hover:text-secondary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-secondary after:transition-all after:duration-300 hover:after:w-full">Nosotros</a>
+            <a href="productos.html" class="hover:text-secondary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-secondary after:transition-all after:duration-300 hover:after:w-full">Productos</a>
+            <a href="servicios.html" class="hover:text-secondary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-secondary after:transition-all after:duration-300 hover:after:w-full">Servicios</a>
+            <a href="blog.html" class="hover:text-secondary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-secondary after:transition-all after:duration-300 hover:after:w-full">Blog</a>
+            <a href="contactanos.html" class="hover:text-secondary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-secondary after:transition-all after:duration-300 hover:after:w-full">Contacto</a>
+           
+            <div class="buscar-acceso flex items-center gap-4">
+                <span class="cursor-pointer hover:scale-110 transition-transform">🔍 Buscar</span>
+                <a href="login.html" class="bg-secondary hover:bg-secondary/90 px-5 py-2 rounded-md font-medium transition-all transform hover:scale-105 hover:shadow-lg flex items-center gap-2">
+                    <!-- Icono dinámico -->
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="animate-pulse">
+                        <circle cx="12" cy="12" r="11"/>
+                        <circle cx="12" cy="9" r="3"/>
+                        <path d="M6 19a6 6 0 0 1 12 0"/>
+                    </svg>
+                    Acceso a clientes
+                </a>
+                 <span class="cursor-pointer hover:scale-110 transition-transform">🛒</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <h1><i>🚗 Bienvenidos a Taller García Motors</i></h1>
+        
+        <p class="text-gray-700 text-lg md:text-xl leading-relaxed max-w-4xl mx-auto text-center mb-10 animate-slide-up">
+            Tu vehículo en las mejores manos. Nos dedicamos a brindar servicios mecánicos de calidad, honestos y confiables para que tú y tu familia viajen siempre seguros. Contamos con personal experto, herramientas modernas y el compromiso de dejar tu auto como nuevo. Ya sea una revisión sencilla, mantenimiento general o una reparación compleja, estamos aquí para ayudarte. ¡Tu satisfacción y la seguridad de tu auto son nuestra prioridad!
+        </p>
+
+        <div class="flex justify-center mb-12 animate-fade-in">
+            <img src="IMAGEN/IMAGEN.P.jpg" alt="Imagen del taller" class="w-full max-w-3xl h-auto rounded-xl card-shadow hover-lift hover:scale-[1.02] transition-transform duration-500">
+        </div>
+
+        <!-- Sección Nosotros con animaciones -->
+        <section class="nosotros-item bg-white rounded-xl p-8 card-shadow hover-lift mb-16 animate-slide-up">
+            <h3 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-primary mb-4 border-b-2 border-secondary inline-block pb-2 relative overflow-hidden">
+                Sobre Nosotros
+                <span class="absolute bottom-0 left-0 w-full h-1 bg-secondary transform -translate-x-full animate-[barra_1.5s_forwards]"></span>
+            </h3>
+            <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                Somos un taller mecánico con más de 15 años de experiencia, dedicado al cuidado y reparación de vehículos de todas las marcas. Nuestro objetivo principal es brindar un servicio honesto, rápido y de alta calidad, para que nuestros clientes viajen siempre seguros.
+            </p>
+
+            <h3 class="text-[clamp(1.3rem,2.5vw,2rem)] font-bold text-primary mb-3 border-b-2 border-secondary inline-block pb-2 relative overflow-hidden">
+                Misión
+                <span class="absolute bottom-0 left-0 w-full h-1 bg-secondary transform -translate-x-full animate-[barra_1.5s_forwards]"></span>
+            </h3>
+            <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                Ofrecer soluciones integrales de mantenimiento y reparación automotriz, utilizando tecnología moderna, repuestos certificados y un equipo humano altamente capacitado.
+            </p>
+
+            <h3 class="text-[clamp(1.3rem,2.5vw,2rem)] font-bold text-primary mb-3 border-b-2 border-secondary inline-block pb-2 relative overflow-hidden">
+                Visión
+                <span class="absolute bottom-0 left-0 w-full h-1 bg-secondary transform -translate-x-full animate-[barra_1.5s_forwards]"></span>
+            </h3>
+            <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                Ser el taller mecánico de referencia en nuestra zona, reconocido por la confianza, transparencia y excelencia en cada trabajo realizado.
+            </p>
+
+            <h3 class="text-[clamp(1.3rem,2.5vw,2rem)] font-bold text-primary mb-4 border-b-2 border-secondary inline-block pb-2 relative overflow-hidden">
+                Nuestros Valores
+                <span class="absolute bottom-0 left-0 w-full h-1 bg-secondary transform -translate-x-full animate-[barra_1.5s_forwards]"></span>
+            </h3>
+            <ul class="valores grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                <li class="bg-gray-50 p-4 rounded-lg border-l-4 border-primary hover:border-secondary transition-colors hover:shadow-md transform hover:scale-105 duration-300">✅ Honestidad y transparencia</li>
+                <li class="bg-gray-50 p-4 rounded-lg border-l-4 border-primary hover:border-secondary transition-colors hover:shadow-md transform hover:scale-105 duration-300">✅ Calidad y garantía</li>
+                <li class="bg-gray-50 p-4 rounded-lg border-l-4 border-primary hover:border-secondary transition-colors hover:shadow-md transform hover:scale-105 duration-300">✅ Respeto por el cliente</li>
+                <li class="bg-gray-50 p-4 rounded-lg border-l-4 border-primary hover:border-secondary transition-colors hover:shadow-md transform hover:scale-105 duration-300">✅ Mejora continua</li>
+            </ul>
+        </section>
+
+        <!-- Galería de imágenes dinámica -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+            <img src="IMAGEN/IMAGEN.P.jpg" alt="Trabajo mecánico" class="w-full h-64 object-cover rounded-lg card-shadow hover-lift hover:rotate-1 transition-transform duration-500">
+            <img src="IMAGEN/IMAGEN.P.jpg" alt="Repuestos" class="w-full h-64 object-cover rounded-lg card-shadow hover-lift hover:-rotate-1 transition-transform duration-500">
+            <img src="IMAGEN/IMAGEN.P.jpg" alt="Diagnóstico" class="w-full h-64 object-cover rounded-lg card-shadow hover-lift hover:rotate-1 transition-transform duration-500">
+        </div>
+    </main>
+    <!-- Pie de página -->
+    <footer class="bg-primary text-white py-10 px-6 md:px-12 lg:px-20">
+        <div class="footer-contenido grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+            <div>
+                <h4 class="text-xl font-bold mb-3">Garcia Motors</h4>
+                <p class="text-gray-300">Tu taller de confianza desde hace más de 15 años, brindando soluciones automotrices de calidad.</p>
+            </div>
+
+            <div class="footer-enlaces">
+                <h4 class="text-lg font-bold mb-3">Enlaces</h4>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="text-gray-300 hover:text-secondary transition-colors">Inicio</a></li>
+                    <li><a href="nosotros.html" class="text-gray-300 hover:text-secondary transition-colors">Nosotros</a></li>
+                    <li><a href="productos.html"text-gray-300 hover:text-secondary transition-colors">Productos</a></li>
+                    <li><a href="servicios.html" class="text-gray-300 hover:text-secondary transition-colors">Servicios</a></li>
+                    <li><a href="contactanos.html" class="text-gray-300 hover:text-secondary transition-colors">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-enlaces">
+                <h4 class="text-lg font-bold mb-3">Ayuda</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">FAQ</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Política de Privacidad</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Términos y Condiciones</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Servicio al Cliente</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Mapa del Sitio</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Guías</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-3">Suscríbete</h4>
+                <p class="text-gray-300 mb-3">Recibe ofertas y novedades exclusivas</p>
+                <input type="email" placeholder="Tu correo electrónico" class="w-full p-2 rounded bg-white/10 border border-white/20 text-white mb-3 focus:outline-none focus:border-secondary">
+                <button class="w-full bg-secondary hover:bg-secondary/90 py-2 rounded font-medium transition-colors">Suscribirme ahora</button>
+            </div>
+        </div>
+
+        <div class="copyright border-t border-white/20 pt-6 text-center text-gray-400 text-sm">
+            <p>© 2026 | Taller Mecánico Garcia Motors | Todos los derechos reservados. | Políticas de privacidad | Términos y condiciones</p>
+        </div>
+    </footer>   
+</body>
+</html>

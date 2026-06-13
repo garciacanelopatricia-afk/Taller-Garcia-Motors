@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller Mecánico García Motors</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="es.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0A2342',
+                        secondary: '#F59E0B',
+                        darkblue: '#0F3460',
+                        lightblue: '#164888',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            }
+            .card-shadow {
+                box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+            }
+            .centrar {
+                @apply max-w-7xl mx-auto px-6 md:px-12 lg:px-20;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navegación -->
+    <nav class="bg-primary text-white py-4 px-6 md:px-12 lg:px-20 flex flex-col md:flex-row justify-between items-center">
+        <div class="flex items-center mb-4 md:mb-0 gap-0">
+            <div class="w-20 h-20 flex items-center justify-center overflow-hidden">
+                <img src="IMAGEN/image.png" alt="Logo García Motors" class="w-full h-full object-contain">
+            </div>
+            <div>
+                <h4 class="text-xl font-bold m-1 p-1">García Motors</h4>
+                <p class="text-xs text-gray-300 m-1 p-1">SOLUCIONES AUTOMOTRICES</p>
+            </div>
+        </div>
+        
+        <div class="flex items-center space-x-6">
+            <a href="index.html" class="hover:text-secondary transition-colors">Inicio</a>
+            <a href="nosotros.html" class="hover:text-secondary transition-colors">Nosotros</a>
+            <a href="productos.html" class="hover:text-secondary transition-colors">Productos</a>
+            <a href="servicios.html" class="hover:text-secondary transition-colors">Servicios</a>
+            <a href="blog.html" class="hover:text-secondary transition-colors">Blog</a>
+            <a href="contactanos.html" class="hover:text-secondary transition-colors">Contacto</a>
+           
+            <div class="flex items-center gap-4">
+                <span class="cursor-pointer">🔍 Buscar</span>
+                <a href="login.html" class="bg-secondary hover:bg-secondary/90 px-5 py-2 rounded-md font-medium transition-colors">Acceso a clientes</a>
+                <span class="cursor-pointer hover:scale-110 transition-transform relative text-xl">🛒
+                    <span class="absolute -top-2 -right-2 bg-red-600 text-white text-xs rounded-full w-4 h-4 flex items-center justify-center">1</span>
+                </span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- ENCABEZADO DE SERVICIOS -->
+       <header class="bg-primary text-white py-16 centrar text-center">
+        <h1 class="containerp">NUESTROS SERVICIOS</h1>
+        <p class="max-w-3xl mx-auto text-gray-200 text-lg">
+            En García Motors nos encargamos de cuidar y reparar tu vehículo con la mejor calidad. Contamos con equipo especializado, herramientas modernas y repuestos certificados.
+        </p>
+    </header>
+       <!-- LISTA DE SERVICIOS -->
+    <section class="py-16 centrar">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+            <div class="bg-white rounded-lg p-6 card-shadow hover:scale-[1.02] transition-transform text-center">
+                <h2 class="text-xl font-semibold text-primary">Mecánica general</h2>
+            </div>
+            <div class="bg-white rounded-lg p-6 card-shadow hover:scale-[1.02] transition-transform text-center">
+                <h2 class="text-xl font-semibold text-primary">Balanceo</h2>
+            </div>
+            <div class="bg-white rounded-lg p-6 card-shadow hover:scale-[1.02] transition-transform text-center">
+                <h2 class="text-xl font-semibold text-primary">Alineamiento</h2>
+            </div>
+            <div class="bg-white rounded-lg p-6 card-shadow hover:scale-[1.02] transition-transform text-center">
+                <h2 class="text-xl font-semibold text-primary">Suspensión y dirección</h2>
+            </div>
+            <div class="bg-white rounded-lg p-6 card-shadow hover:scale-[1.02] transition-transform text-center">
+                <h2 class="text-xl font-semibold text-primary">Reparación de motor</h2>
+            </div>
+            <div class="bg-white rounded-lg p-6 card-shadow hover:scale-[1.02] transition-transform text-center">
+                <h2 class="text-xl font-semibold text-primary">Venta de repuestos originales y alternativos</h2>
+            </div>
+        </div>
+
+        <!-- TABLA DE PRECIOS -->
+         <section>
+        <h3 class="text-2xl font-bold text-center text-primary mb-8">Lista de precios de servicios</h3>
+        <div class="overflow-x-auto">
+            <table class="w-full border-collapse bg-white rounded-lg card-shadow overflow-hidden">
+                <thead>
+                    <tr class="bg-primary text-white">
+                        <th class="border border-gray-200 px-4 py-4 text-center">Servicio</th>
+                        <th class="border border-gray-200 px-4 py-4 text-center">Descripción</th>
+                        <th class="border border-gray-200 px-4 py-4 text-center">Precio (S/.)</th>
+                    </tr>
+                </thead>
+                <tbody class="text-gray-700">
+                    <tr class="hover:bg-gray-100 transition-colors">
+                        <td class="border border-gray-200 px-4 py-3 text-center">Balanceo de fierro</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center">Balanceo de llantas de fierro</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center font-semibold text-secondary">45</td>
+                    </tr>
+                    <tr class="hover:bg-gray-100 transition-colors">
+                        <td class="border border-gray-200 px-4 py-3 text-center">Cambio de embrague</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center">Desmontaje, rectificación y cambio de piezas</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center font-semibold text-secondary">50</td>
+                    </tr>
+                    <tr class="hover:bg-gray-100 transition-colors">
+                        <td class="border border-gray-200 px-4 py-3 text-center">Revisión de frenos</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center">Revisión o cambio de balatas</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center font-semibold text-secondary">40</td>
+                    </tr>
+                    <tr class="hover:bg-gray-100 transition-colors">
+                        <td class="border border-gray-200 px-4 py-3 text-center">Cremallera</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center">Revisión y cambio de cremallera</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center font-semibold text-secondary">80</td>
+                    </tr>
+                    <tr class="hover:bg-gray-100 transition-colors">
+                        <td class="border border-gray-200 px-4 py-3 text-center">Mantenimiento General</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center">Revisión completa de sistemas</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center font-semibold text-secondary">70</td>
+                    </tr>
+                    <tr class="hover:bg-gray-100 transition-colors">
+                        <td class="border border-gray-200 px-4 py-3 text-center">Alineamiento</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center">Alineación de dirección</td>
+                        <td class="border border-gray-200 px-4 py-3 text-center font-semibold text-secondary">15</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- GALERÍA DE IMÁGENES -->
+    <section class="py-8 centrar">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <img src="IMAGEN/balanceo.jpg" alt="Trabajo mecánico" class="w-full h-64 object-cover rounded-lg card-shadow hover:scale-105 hover:rotate-1 transition-transform duration-500">
+            <img src="IMAGEN/Cambio past.jpg" alt="Repuestos" class="w-full h-64 object-cover rounded-lg card-shadow hover:scale-105 hover:-rotate-1 transition-transform duration-500">
+            <img src="IMAGEN/acei.webp" alt="Diagnóstico" class="w-full h-64 object-cover rounded-lg card-shadow hover:scale-105 hover:rotate-1 transition-transform duration-500">
+    </div>
+  </section>
+  </section>
+     <!-- Pie de página -->
+    <footer class="bg-primary text-white py-10 px-6 md:px-12 lg:px-20">
+        <div class="footer-contenido grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+            <div>
+                <h4 class="text-xl font-bold mb-3">Garcia Motors</h4>
+                <p class="text-gray-300">Tu taller de confianza desde hace más de 15 años, brindando soluciones automotrices de calidad.</p>
+            </div>
+
+            <div class="footer-enlaces">
+                <h4 class="text-lg font-bold mb-3">Enlaces</h4>
+                <ul class="space-y-2">
+                    <li><a href="index.html"text-gray-300 hover:text-secondary transition-colors">Inicio</a></li>
+                    <li><a href="nosotros.html" class="text-gray-300 hover:text-secondary transition-colors">Nosotros</a></li>
+                    <li><a href="productos.html" class="text-gray-300 hover:text-secondary transition-colors">Productos</a></li>
+                    <li><a href="servicios.html" class="text-gray-300 hover:text-secondary transition-colors">Servicios</a></li>
+                    <li><a href="contactanos.html"text-gray-300 hover:text-secondary transition-colors">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-enlaces">
+                <h4 class="text-lg font-bold mb-3">Ayuda</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">FAQ</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Política de Privacidad</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Términos y Condiciones</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Servicio al Cliente</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Mapa del Sitio</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Guías</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-3">Suscríbete</h4>
+                <p class="text-gray-300 mb-3">Recibe ofertas y novedades exclusivas</p>
+                <input type="email" placeholder="Tu correo electrónico" class="w-full p-2 rounded bg-white/10 border border-white/20 text-white mb-3 focus:outline-none focus:border-secondary">
+                <button class="w-full bg-secondary hover:bg-secondary/90 py-2 rounded font-medium transition-colors">Suscribirme ahora</button>
+            </div>
+        </div>
+
+        <div class="copyright border-t border-white/20 pt-6 text-center text-gray-400 text-sm">
+            <p>© 2026 | Taller Mecánico Garcia Motors | Todos los derechos reservados. | Políticas de privacidad | Términos y condiciones</p>
+        </div>
+    </footer>   
+</body>
+</html>

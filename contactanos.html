@@ -1,0 +1,258 @@
+                                                                                                            <!DOCTYPE html>
+                                                                                                            <html lang="es">
+                                                                                                            <head>
+                                                                                                                <meta charset="UTF-8">
+                                                                                                                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                                                                                                                <title>Taller Mecánico García / Contactos</title>
+                                                                                                                <script src="https://cdn.tailwindcss.com"></script>
+                                                                                                                <link rel="stylesheet" href="es.css">
+                                                                                                                <script>
+                                                                                                                    tailwind.config = {
+                                                                                                                        theme: {
+                                                                                                                            extend: {
+                                                                                                                                colors: {
+                                                                                                                                    primary: '#0A2342',
+                                                                                                                                    secondary: '#F59E0B',
+                                                                                                                                    darkblue: '#0F3460',
+                                                                                                                                    lightblue: '#164888',
+                                                                                                                                    plomo: '#6B7280',
+                                                                                                                                },
+                                                                                                                                fontFamily: {
+                                                                                                                                    sans: ['Inter', 'sans-serif'],
+                                                                                                                                },
+                                                                                                                                animation: {
+                                                                                                                                    'fade-in': 'fadeIn 1s ease-in-out',
+                                                                                                                                    'slide-up': 'slideUp 0.8s ease-out',
+                                                                                                                                    'pulse-slow': 'pulse 3s infinite',
+                                                                                                                                },
+                                                                                                                                keyframes: {
+                                                                                                                                    fadeIn: {
+                                                                                                                                        '0%': { opacity: '0' },
+                                                                                                                                        '100%': { opacity: '1' },
+                                                                                                                                    },
+                                                                                                                                    slideUp: {
+                                                                                                                                        '0%': { transform: 'translateY(30px)', opacity: '0' },
+                                                                                                                                        '100%': { transform: 'translateY(0)', opacity: '1' },
+                                                                                                                                    }
+                                                                                                                                }
+                                                                                                                            }
+                                                                                                                        }
+                                                                                                                    }
+                                                                                                                </script>
+                                                                                                                <style type="text/tailwindcss">
+                                                                                                                    @layer utilities {
+                                                                                                                        .text-shadow {
+                                                                                                                            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+                                                                                                                        }
+                                                                                                                        .card-shadow {
+                                                                                                                            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+                                                                                                                        }
+                                                                                                                        .hover-lift {
+                                                                                                                            transition: transform 0.3s ease, box-shadow 0.3s ease;
+                                                                                                                        }
+                                                                                                                        .hover-lift:hover {
+                                                                                                                            transform: translateY(-5px);
+                                                                                                                            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+                                                                                                                        }
+                                                                                                                        .input-focus {
+                                                                                                                            transition: all 0.3s ease;
+                                                                                                                        }
+                                                                                                                        .input-focus:focus {
+                                                                                                                            transform: scale(1.02);
+                                                                                                                        }
+                                                                                                                    }
+                                                                                                                </style>
+                                                                                                            </head>
+                                                                                                            <body class="font-sans overflow-x-hidden">
+                                                                                                                <!-- Navegación Dinámica -->
+                                                                                                                       <nav class="bg-primary text-white py-4 px-6 md:px-12 lg:px-20 flex flex-col md:flex-row justify-between items-center sticky top-0 z-50 shadow-lg transition-all duration-300 hover:bg-darkblue">
+                                                                                                                    <div class="flex items-center mb-4 md:mb-0 gap-0">
+                                                                                                                        <div class="w-20 h-20 flex items-center justify-center overflow-hidden hover:scale-105 transition-transform duration-300">
+                                                                                                                            <img src="IMAGEN/image.png" alt="Logo García Motors" class="w-full h-full object-contain">
+                                                                                                                        </div>
+                                                                                                                        <div>
+                                                                                                                            <h4 class="text-xl font-bold m-1 p-1 animate-pulse-slow">García Motors</h4>
+                                                                                                                            <p class="text-xs text-gray-300 m-1 p-1 tracking-wider">SOLUCIONES AUTOMOTRICES</p>
+                                                                                                                        </div>
+                                                                                                                    </div>
+                                                                                                                    
+                                                                                                                    <div class="flex items-center space-x-6">
+                                                                                                                        <a href="index.html" class="hover:text-secondary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-secondary after:transition-all after:duration-300 hover:after:w-full">Inicio</a>
+                                                                                                                        <a href="nosotros.html" class="hover:text-secondary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-secondary after:transition-all after:duration-300 hover:after:w-full">Nosotros</a>
+                                                                                                                        <a href="productos.html" class="hover:text-secondary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-secondary after:transition-all after:duration-300 hover:after:w-full">Productos</a>
+                                                                                                                        <a href="servicios.html" class="hover:text-secondary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-secondary after:transition-all after:duration-300 hover:after:w-full">Servicios</a>
+                                                                                                                        <a href="blog.html" class="hover:text-secondary transition-colors relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-secondary after:transition-all after:duration-300 hover:after:w-full">Blog</a>
+                                                                                                                        <a href="contactanos.html" class="text-secondary font-bold relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-secondary">Contacto</a>
+                                                                                                                    
+                                                                                                                        <div class="buscar-acceso flex items-center gap-4">
+                                                                                                                            <span class="cursor-pointer hover:scale-110 transition-transform">🔍 Buscar</span>
+                                                                                                                            <a href="login.html" class="bg-secondary hover:bg-secondary/90 px-5 py-2 rounded-md font-medium transition-all transform hover:scale-105 hover:shadow-lg flex items-center gap-2">
+                                                                                                                                <!-- Icono dinámico -->
+                                                                                                                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="animate-pulse">
+                                                                                                                                    <circle cx="12" cy="12" r="11"/>
+                                                                                                                                    <circle cx="12" cy="9" r="3"/>
+                                                                                                                                    <path d="M6 19a6 6 0 0 1 12 0"/>
+                                                                                                                                </svg>
+                                                                                                                                Acceso a clientes
+                                                                                                                            </a>
+                                                                                                                            <span class="cursor-pointer hover:scale-110 transition-transform relative">🛒<span class="absolute -top-2 -right-2 bg-red-600 text-white text-xs rounded-full w-4 h-4 flex items-center justify-center">1</span></span>
+                                                                                                                        </div>
+                                                                                                                    </div>
+                                                                                                                </nav>
+
+                                                                                                            <!-- ENCABEZADO DE CONTACTO -->
+                                                                                                            <header>
+                                                                                                            <div class="containerp">
+                                                                                                                        <h1>
+                                                                                                                        <center>📞 CONTÁCTANOS</center>
+                                                                                                                        <span></span>
+                                                                                                                    </h1>
+                                                                                                                    <p>
+                                                                                                                        Estamos aquí para ayudarte. Envíanos tu consulta o visítanos en nuestro taller.
+                                                                                                                    </p>
+                                                                                                                </div>
+                                                                                                            </header>
+                                                                                                            </div>
+                                                                                                                </header>
+                                                                                                                <!-- CONTENIDO PRINCIPAL -->
+                                                                                                                <main class="px-6 md:px-12 lg:px-20 py-16 bg-gray-50 min-h-screen">
+                                                                                                                    <div class="container mx-auto max-w-7xl">
+                                                                                                                        <!-- MAPA DE GOOGLE MAPS (AGREGADO AQUÍ) -->
+                                                                                                                        <section class="mb-16 animate-fade-in">
+                                                                                                                            <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-center text-primary mb-8">📍 Nuestra Ubicación</h2>
+                                                                                                                            <div class="w-full h-[400px] rounded-xl card-shadow hover-lift overflow-hidden border-4 border-white">
+                                                                                                                                <!-- Código de Google Maps - Reemplaza el enlace por el de tu ubicación exacta si lo necesitas -->
+                                                                                                                                <iframe 
+                                                                                                                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.627617557423!2d-76.13711339001061!3d-13.435361769251545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9110159ca26f57c5%3A0xdbe32dc8bd8fce63!2sAUTOSERVICIOS%20GARC%C3%8DA%20MOTORS!5e0!3m2!1ses!2spe!4v1780553753681!5m2!1ses!2spe" 
+                                                                                                                                    width="100%" 
+                                                                                                                                    height="100%" 
+                                                                                                                                    style="border:0;" 
+                                                                                                                                    allowfullscreen="" 
+                                                                                                                                    loading="lazy" 
+                                                                                                                                    referrerpolicy="no-referrer-when-downgrade">
+                                                                                                                                </iframe>
+                                                                                                                            </div>
+                                                                                                                        </section>
+
+                                                                                                                        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+                                                                                                                            <!-- FORMULARIO DE CONTACTO -->
+                                                                                                                            <section id="contacto" class="lg:col-span-2 animate-slide-up">
+                                                                                                                                <div class="bg-white rounded-2xl p-8 md:p-10 card-shadow hover-lift">
+                                                                                                                                    <h2 class="text-[clamp(1.5rem,3vw,2rem)] font-bold text-primary mb-4 flex items-center gap-2">
+                                                                                                                                        ✍️ <i>Formulario de contacto</i>
+                                                                                                                                    </h2>
+                                                                                                                                    <p class="text-gray-600 mb-8 italic">Envíanos tu mensaje o consulta, te responderemos a la brevedad posible.</p>
+
+                                                                                                                                    <form class="space-y-5">
+                                                                                                                                        <div>
+                                                                                                                                            <label class="block text-gray-700 font-medium mb-1">Nombres completos:</label>
+                                                                                                                                            <input type="text" placeholder="Escribe tu nombre completo" class="w-full px-4 py-3 border border-gray-300 rounded-lg input-focus focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none">
+                                                                                                                                        </div>
+
+                                                                                                                                        <div>
+                                                                                                                                            <label class="block text-gray-700 font-medium mb-1">Correo Electrónico:</label>
+                                                                                                                                            <input type="email" placeholder="tucorreo@ejemplo.com" class="w-full px-4 py-3 border border-gray-300 rounded-lg input-focus focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none">
+                                                                                                                                        </div>
+
+                                                                                                                                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                                                                                                                            <div>
+                                                                                                                                                <label class="block text-gray-700 font-medium mb-1">Dirección:</label>
+                                                                                                                                                <input type="text" placeholder="Tu dirección" class="w-full px-4 py-3 border border-gray-300 rounded-lg input-focus focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none">
+                                                                                                                                            </div>
+                                                                                                                                            <div>
+                                                                                                                                                <label class="block text-gray-700 font-medium mb-1">Teléfono:</label>
+                                                                                                                                                <input type="tel" placeholder="Tu número de teléfono" class="w-full px-4 py-3 border border-gray-300 rounded-lg input-focus focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none">
+                                                                                                                                            </div>
+                                                                                                                                        </div>
+
+                                                                                                                                        <div>
+                                                                                                                                            <label class="block text-gray-700 font-medium mb-1">Mensaje:</label>
+                                                                                                                                            <textarea placeholder="Escribe aquí tu mensaje..." rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg input-focus focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none"></textarea>
+                                                                                                                                        </div>
+
+                                                                                                                                        <button type="submit" class="w-full bg-primary hover:bg-darkblue text-white font-semibold py-3 px-6 rounded-lg transition-all transform hover:scale-[1.02] hover:shadow-lg">
+                                                                                                                                            🚀 Enviar mensaje
+                                                                                                                                        </button>
+                                                                                                                                    </form>
+                                                                                                                                </div>
+                                                                                                                            </section>
+
+                                                                                                                            <!-- INFORMACIÓN DE CONTACTO -->
+                                                                                                                            <aside class="space-y-6 animate-slide-up" style="animation-delay: 0.3s;">
+                                                                                                                                <div class="bg-white rounded-xl p-6 card-shadow hover-lift border-t-4 border-secondary">
+                                                                                                                                    <h3 class="text-xl font-bold text-primary mb-4">📬 Información</h3>
+                                                                                                                                    <ul class="space-y-3 text-gray-700">
+                                                                                                                                        <li class="flex items-start gap-2"><strong class="text-oro">📍</strong> Av. Panamericana Sur Km 199</li>
+                                                                                                                                        <li class="flex items-start gap-2"><strong class="text-oro">📞</strong> 949869831</li>
+                                                                                                                                        <li class="flex items-start gap-2"><strong class="text-oro">💬</strong> +51 947 149 417</li>
+                                                                                                                                        <li class="flex items-start gap-2"><strong class="text-oro">✉️</strong> garciamotors_o3_g@tallermecanico.com</li>
+                                                                                                                                        <li class="flex items-start gap-2"><strong class="text-oro">⏰</strong> Lun - Vie: 8:00 am -1:00 pm - 1:00 pm - 6:00 pm <br>Sabado: 8:00 am -1:00 pm <br>  <span class="text-red-600 font-medium">Dom: Cerrado</span></li>
+                                                                                                                                    </ul>
+                                                                                                                                </div>
+
+                                                                                                                                <!-- REDES SOCIALES -->
+                                                                                                                                <div class="bg-white rounded-xl p-6 card-shadow hover-lift">
+                                                                                                                                    <h3 class="text-xl font-bold text-primary mb-4">🌐 Síguenos</h3>
+                                                                                                                                    <div class="flex flex-col gap-3">
+                                                                                                                                        <a href="https://www.facebook.com/fatima.canelo.35/photos_by" target="_blank" class="flex items-center gap-2 bg-blue-600 text-white py-2 px-3 rounded-lg hover:bg-blue-700 transition-colors transform hover:scale-105">
+                                                                                                                                            <span>📘</span> Facebook
+                                                                                                                                        </a>
+                                                                                                                                        <a href="https://www.instagram.com/" target="_blank" class="flex items-center gap-2 bg-gradient-to-r from-purple-600 to-pink-500 text-white py-2 px-3 rounded-lg hover:opacity-90 transition-colors transform hover:scale-105">
+                                                                                                                                            <span>📷</span> Instagram
+                                                                                                                                        </a>
+                                                                                                                                        <a href="https://web.whatsapp.com/" target="_blank" class="flex items-center gap-2 bg-green-600 text-white py-2 px-3 rounded-lg hover:bg-green-700 transition-colors transform hover:scale-105">
+                                                                                                                                            <span>💚</span> WhatsApp
+                                                                                                                                        </a>
+                                                                                                                                    </div>
+                                                                                                                                </div>
+                                                                                                                            </aside>
+                                                                                                                        </div>
+                                                                                                                    </div>
+                                                                                                                </main>
+                                                                                                                 <!-- Pie de página -->
+    <footer class="bg-primary text-white py-10 px-6 md:px-12 lg:px-20">
+        <div class="footer-contenido grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+            <div>
+                <h4 class="text-xl font-bold mb-3">Garcia Motors</h4>
+                <p class="text-gray-300">Tu taller de confianza desde hace más de 15 años, brindando soluciones automotrices de calidad.</p>
+            </div>
+
+            <div class="footer-enlaces">
+                <h4 class="text-lg font-bold mb-3">Enlaces</h4>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="text-gray-300 hover:text-secondary transition-colors">Inicio</a></li>
+                    <li><a href="nosotros.html" class="text-gray-300 hover:text-secondary transition-colors">Nosotros</a></li>
+                    <li><a href="productos.html"text-gray-300 hover:text-secondary transition-colors">Productos</a></li>
+                    <li><a href="servicios.html" class="text-gray-300 hover:text-secondary transition-colors">Servicios</a></li>
+                    <li><a href="contactanos.html" class="text-gray-300 hover:text-secondary transition-colors">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-enlaces">
+                <h4 class="text-lg font-bold mb-3">Ayuda</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">FAQ</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Política de Privacidad</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Términos y Condiciones</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Servicio al Cliente</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Mapa del Sitio</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Guías</a></li>
+                    <li><a href="#" class="text-gray-300 hover:text-secondary transition-colors">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-3">Suscríbete</h4>
+                <p class="text-gray-300 mb-3">Recibe ofertas y novedades exclusivas</p>
+                <input type="email" placeholder="Tu correo electrónico" class="w-full p-2 rounded bg-white/10 border border-white/20 text-white mb-3 focus:outline-none focus:border-secondary">
+                <button class="w-full bg-secondary hover:bg-secondary/90 py-2 rounded font-medium transition-colors">Suscribirme ahora</button>
+            </div>
+        </div>
+
+        <div class="copyright border-t border-white/20 pt-6 text-center text-gray-400 text-sm">
+            <p>© 2026 | Taller Mecánico Garcia Motors | Todos los derechos reservados. | Políticas de privacidad | Términos y condiciones</p>
+        </div>
+    </footer>   
+</body>
+</html>
+                                                                                                              
